@@ -1,0 +1,27 @@
+{
+  "name": "チャレンジダン｜段階別チャレンジ",
+  "short_name": "チャレンジダン",
+  "description": "問題を段（級）に分けて並べ、合格したら次の段へ進むチャレンジ。先生はタップで合格をつけるだけ、答えを入れておけば生徒が端末で自分で解いて自動で丸つけも。段ごとの人数・一人ひとりの進み・つまずいている段が一目でわかり、問題カードと合格証も印刷",
+  "id": "/challenge-dan/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
